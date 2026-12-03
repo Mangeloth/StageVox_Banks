@@ -1,0 +1,15 @@
+[
+  {
+    "id": "c-zoé-larregui-f07ref",
+    "file": "f-voz-en-vivo.json",
+    "name": "VOZ EN VIVO",
+    "author": "StageVox",
+    "type": "fabrica",
+    "genre": ["rock", "pop", "alternativo"],
+    "scenes": ["ZOÉ", "LARREGUI", "SIDDHARTHA", "PORTER", "CAMILO 7", "LITTLE JSS", "ENJAMBRE", "LOS BUNKERS", "CAFÉ TACVBA"],
+    "desc": "Voz clara en escenario sin saturación de efectos: rock alternativo, synth-pop y retro.",
+    "downloads": 0,
+    "date": "2026-12-03",
+    "version": 1
+  }
+]

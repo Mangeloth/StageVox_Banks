@@ -1,0 +1,74 @@
+name: Regenerar índice de bancos
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'banks/c-*.json'
+      - 'banks/f-*.json'
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+jobs:
+  reindex:
+    if: github.event_name == 'push' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Regenerar _indice.json
+        run: |
+          python3 - <<'PYEOF'
+          import json, os, glob, re, datetime
+
+          banks_dir = "banks"
+          out_path  = os.path.join(banks_dir, "_indice.json")
+
+          entries = []
+          for path in sorted(glob.glob(os.path.join(banks_dir, "*.json"))):
+              if os.path.basename(path) == "_indice.json":
+                  continue
+              try:
+                  with open(path, encoding="utf-8") as f:
+                      data = json.load(f)
+              except Exception as e:
+                  print(f"  Saltando {path}: {e}")
+                  continue
+
+              meta = data.get("meta", {})
+              bank = data.get("bank", {})
+              scenes = [s.get("name","") for s in bank.get("scenes", [])] if isinstance(bank.get("scenes"), list) else meta.get("scenes", [])
+
+              entry = {
+                  "id":        meta.get("id", os.path.splitext(os.path.basename(path))[0]),
+                  "file":      os.path.basename(path),
+                  "name":      bank.get("name", meta.get("name", "Sin nombre")),
+                  "author":    meta.get("author", "StageVox"),
+                  "type":      meta.get("type", "community"),
+                  "genre":     meta.get("genre", []),
+                  "scenes":    scenes,
+                  "desc":      meta.get("desc", ""),
+                  "downloads": meta.get("downloads", 0),
+                  "date":      meta.get("date", datetime.date.today().isoformat()),
+                  "version":   meta.get("version", 1)
+              }
+              entries.append(entry)
+              print(f"  + {entry['id']} ({entry['name']})")
+
+          with open(out_path, "w", encoding="utf-8") as f:
+              json.dump(entries, f, ensure_ascii=False, indent=2)
+
+          print(f"\nÍndice actualizado: {len(entries)} bancos → {out_path}")
+          PYEOF
+
+      - name: Commit índice actualizado
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add banks/_indice.json
+          git diff --staged --quiet || git commit -m "chore: actualizar _indice.json [skip ci]"
+          git push
