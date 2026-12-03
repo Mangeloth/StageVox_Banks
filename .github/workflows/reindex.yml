@@ -6,13 +6,9 @@ on:
     paths:
       - 'banks/c-*.json'
       - 'banks/f-*.json'
-  pull_request:
-    types: [closed]
-    branches: [main]
 
 jobs:
   reindex:
-    if: github.event_name == 'push' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -23,7 +19,7 @@ jobs:
       - name: Regenerar _indice.json
         run: |
           python3 - <<'PYEOF'
-          import json, os, glob, re, datetime
+          import json, os, glob, datetime
 
           banks_dir = "banks"
           out_path  = os.path.join(banks_dir, "_indice.json")
@@ -41,13 +37,19 @@ jobs:
 
               meta = data.get("meta", {})
               bank = data.get("bank", {})
-              scenes = [s.get("name","") for s in bank.get("scenes", [])] if isinstance(bank.get("scenes"), list) else meta.get("scenes", [])
+
+              # Extraer nombres de escenas
+              raw_scenes = bank.get("scenes", [])
+              if isinstance(raw_scenes, list):
+                  scenes = [s.get("name", "") if isinstance(s, dict) else str(s) for s in raw_scenes]
+              else:
+                  scenes = meta.get("scenes", [])
 
               entry = {
                   "id":        meta.get("id", os.path.splitext(os.path.basename(path))[0]),
                   "file":      os.path.basename(path),
                   "name":      bank.get("name", meta.get("name", "Sin nombre")),
-                  "author":    meta.get("author", "StageVox"),
+                  "author":    meta.get("author", "Anónimo"),
                   "type":      meta.get("type", "community"),
                   "genre":     meta.get("genre", []),
                   "scenes":    scenes,

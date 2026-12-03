@@ -4,15 +4,14 @@ Repositorio público de bancos de presets para [StageVox](https://github.com/Man
 
 ## ¿Cómo aparece mi banco aquí?
 
-Desde la app StageVox, abre **EXPLORAR BANCOS → COMUNIDAD → Compartir banco**. Tu banco se envía como una propuesta que el equipo revisa antes de publicar.
+Desde la app StageVox, abre **EXPLORAR BANCOS → COMUNIDAD → Compartir banco**. Tu banco se envía como una propuesta que el equipo revisa antes de publicar (generalmente en 24-48 h).
 
 ## Estructura
 
 ```
 banks/
-├── _indice.json          ← catálogo indexado (generado automáticamente)
-├── f-*.json              ← bancos de referencia de fábrica
-└── c-*.json              ← bancos de la comunidad
+├── _indice.json      ← catálogo indexado (generado automáticamente)
+└── c-*.json          ← bancos de la comunidad
 ```
 
 ## Formato de banco
@@ -30,7 +29,7 @@ Cada archivo `.json` sigue el formato estándar de StageVox:
     "desc": "Descripción corta del banco",
     "date": "2026-12-03"
   },
-  "bank": { ... }
+  "bank": { "name": "...", "scenes": [...] }
 }
 ```
 
