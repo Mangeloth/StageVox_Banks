@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": "c-voz-en-vivo-bandas",
+    "file": "c-voz-en-vivo-bandas.json",
+    "name": "VOZ EN VIVO",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "rock",
+      "pop",
+      "alternativo",
+      "referencia"
+    ],
+    "scenes": [
+      "ZOÉ",
+      "LARREGUI",
+      "SIDDHARTHA",
+      "PORTER",
+      "CAMILO 7",
+      "LITTLE JSS",
+      "ENJAMBRE",
+      "LOS BUNKERS",
+      "CAFÉ TACVBA"
+    ],
+    "desc": "9 escenas inspiradas en el sonido vocal de bandas icónicas: Zoé, Enjambre, Café Tacvba, Porter, Los Bunkers y más.",
+    "downloads": 0,
+    "date": "2026-12-03",
+    "version": 1
+  }
+]
