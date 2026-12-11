@@ -1,309 +1,5 @@
 [
   {
-    "id": "c-voz-en-vivo-bandas",
-    "file": "c-voz-en-vivo-bandas.json",
-    "name": "VOZ EN VIVO",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "rock",
-      "pop",
-      "alternativo",
-      "referencia"
-    ],
-    "scenes": [],
-    "desc": "9 escenas inspiradas en el sonido vocal de bandas icónicas: Zoé, Enjambre, Café Tacvba, Porter, Los Bunkers y más.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 1
-  },
-  {
-    "id": "metallica",
-    "file": "metallica.json",
-    "name": "METALLICA",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "metal",
-      "thrash metal",
-      "rock"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "GRITO",
-      "LIMPIO"
-    ],
-    "desc": "4 escenas inspiradas en el sonido vocal de James Hetfield: seco y agresivo para thrash, con presencia en coros y un preset limpio para introducciones acústicas.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "slipknot",
-    "file": "slipknot.json",
-    "name": "SLIPKNOT",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "metal",
-      "heavy"
-    ],
-    "scenes": [
-      "AGRESIVO",
-      "GROWL",
-      "CORO EMO",
-      "LIMPIO"
-    ],
-    "desc": "4 escenas para Corey Taylor (Slipknot): agresivo, growl con octava baja, coro emotivo y limpio.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "deftones",
-    "file": "deftones.json",
-    "name": "DEFTONES",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "alt metal",
-      "shoegaze"
-    ],
-    "scenes": [
-      "SUAVE",
-      "ESTROFA",
-      "PESADO",
-      "SHIMMER"
-    ],
-    "desc": "4 escenas para Chino Moreno (Deftones): atmósferas densas con reverb larga, transiciones suave a pesado y shimmer.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "soad",
-    "file": "soad.json",
-    "name": "SOAD",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "alternative metal",
-      "rock"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "GRITO",
-      "TEATRAL"
-    ],
-    "desc": "4 escenas para Serj Tankian (SOAD): estrofa directa, coro con voces, grito agresivo y modo teatral.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "linkin-park",
-    "file": "linkin-park.json",
-    "name": "LINKIN PARK",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "alternative",
-      "rock"
-    ],
-    "scenes": [
-      "LIMPIO",
-      "ESTROFA",
-      "CORO",
-      "SCREAM"
-    ],
-    "desc": "4 escenas para Chester Bennington (Linkin Park): limpio emotivo, estrofa, coro potente y scream característico.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "limp-bizkit",
-    "file": "limp-bizkit.json",
-    "name": "LIMP BIZKIT",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "rap rock",
-      "rock"
-    ],
-    "scenes": [
-      "RAP",
-      "AGRESIVO",
-      "CORO",
-      "BREAKDOWN"
-    ],
-    "desc": "4 escenas para Fred Durst (Limp Bizkit): rap directo, agresivo, coro y breakdown.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "korn",
-    "file": "korn.json",
-    "name": "KORN",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "metal",
-      "alternative"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "LLANTO",
-      "BREAKDOWN"
-    ],
-    "desc": "4 escenas para Jonathan Davis (Korn): estrofa oscura, coro potente, modo llanto con gender shift y breakdown con growl.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "the-killers",
-    "file": "the-killers.json",
-    "name": "THE KILLERS",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "indie rock",
-      "pop rock",
-      "synth pop"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "PUENTE",
-      "OUTRO"
-    ],
-    "desc": "4 escenas para Brandon Flowers (The Killers): estrofa indie, coro con doblado, puente con tape delay y outro corales.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "muse",
-    "file": "muse.json",
-    "name": "MUSE",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "alt rock",
-      "prog rock",
-      "space rock"
-    ],
-    "scenes": [
-      "DRAMÁTICO",
-      "ESTROFA",
-      "CORO",
-      "SHIMMER"
-    ],
-    "desc": "4 escenas para Matt Bellamy (Muse): dramático con shimmer, estrofa, coro con armonía y efecto shimmer espacial.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "the-strokes",
-    "file": "the-strokes.json",
-    "name": "THE STROKES",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "indie rock",
-      "garage rock",
-      "lo-fi"
-    ],
-    "scenes": [
-      "RETRO",
-      "ESTROFA",
-      "CORO",
-      "SOLO"
-    ],
-    "desc": "4 escenas para Julian Casablancas (The Strokes): sonido retro lo-fi con radio, slap delay y voz procesada.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "arctic-monkeys",
-    "file": "arctic-monkeys.json",
-    "name": "ARCTIC MONKEYS",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "indie rock",
-      "brit pop",
-      "garage"
-    ],
-    "scenes": [
-      "INDIE",
-      "CORO",
-      "CROONER",
-      "PESADO"
-    ],
-    "desc": "4 escenas para Alex Turner (Arctic Monkeys): indie brit, coro con doblado, estilo crooner y versión pesada.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "pearl-jam",
-    "file": "pearl-jam.json",
-    "name": "PEARL JAM",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "grunge",
-      "rock",
-      "alternative"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "GRITO",
-      "ACUSTICO"
-    ],
-    "desc": "4 escenas para Eddie Vedder (Pearl Jam): baritono cálido en estrofas, coro potente, grito y versión acústica.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "nirvana",
-    "file": "nirvana.json",
-    "name": "NIRVANA",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "grunge",
-      "alternative",
-      "rock"
-    ],
-    "scenes": [
-      "SUSURRO",
-      "ESTROFA",
-      "CORO",
-      "GRITO"
-    ],
-    "desc": "4 escenas para Kurt Cobain (Nirvana): del susurro al grito, con flanger en coros y distorsión en momentos extremos.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
     "id": "alice-in-chains",
     "file": "alice-in-chains.json",
     "name": "ALICE IN CHAINS",
@@ -320,300 +16,10 @@
       "PESADO",
       "UNPLUGGED"
     ],
-    "desc": "4 escenas para Layne Staley (Alice in Chains): oscuro, armónico con 4tas, pesado y versión unplugged.",
+    "desc": "Grunge oscuro: delay analógico, phaser, armonías en quintas y hall con agudos apagados.",
     "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "green-day",
-    "file": "green-day.json",
-    "name": "GREEN DAY",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "punk rock",
-      "pop punk",
-      "alternative"
-    ],
-    "scenes": [
-      "PUNK",
-      "ESTROFA",
-      "CORO",
-      "BALADA"
-    ],
-    "desc": "4 escenas para Billie Joe Armstrong (Green Day): punk directo, estrofa, coro potente y balada.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "mcr",
-    "file": "mcr.json",
-    "name": "MY CHEM ROMANCE",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "emo",
-      "pop punk",
-      "alternative"
-    ],
-    "scenes": [
-      "TEATRAL",
-      "EMO",
-      "CORAL",
-      "PUNK"
-    ],
-    "desc": "4 escenas para Gerard Way (My Chemical Romance): teatral, emotivo, coral con coros y punk agresivo.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "simple-plan",
-    "file": "simple-plan.json",
-    "name": "SIMPLE PLAN",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "pop punk",
-      "emo",
-      "punk rock"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "PUENTE",
-      "PUNK"
-    ],
-    "desc": "4 escenas para Pierre Bouvier (Simple Plan): pop punk melódico con slap delay, corales y versión punk directa.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "foo-fighters",
-    "file": "foo-fighters.json",
-    "name": "FOO FIGHTERS",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "alternative rock",
-      "grunge",
-      "rock"
-    ],
-    "scenes": [
-      "LIMPIO",
-      "ESTROFA",
-      "CORO",
-      "EXPLOSIVO"
-    ],
-    "desc": "4 escenas para Dave Grohl (Foo Fighters): del limpio al explosivo, con coros grandiosos.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "rammstein",
-    "file": "rammstein.json",
-    "name": "RAMMSTEIN",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "industrial metal",
-      "neue deutsche härte",
-      "metal"
-    ],
-    "scenes": [
-      "INDUSTRIAL",
-      "ESTROFA",
-      "CORO",
-      "GUTURAL"
-    ],
-    "desc": "4 escenas para Till Lindemann (Rammstein): industrial seco, estrofa poderosa, coro masivo y modo gutural con octava baja.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "marilyn-manson",
-    "file": "marilyn-manson.json",
-    "name": "MARILYN MANSON",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "industrial rock",
-      "shock rock",
-      "metal"
-    ],
-    "scenes": [
-      "OSCURO",
-      "ESTROFA",
-      "INDUSTRIAL",
-      "TEATRAL"
-    ],
-    "desc": "4 escenas para Marilyn Manson: oscuro con reverb larga, industrial seco, con distorsión y modo teatral.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "soundgarden",
-    "file": "soundgarden.json",
-    "name": "SOUNDGARDEN",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "grunge",
-      "alternative metal",
-      "hard rock"
-    ],
-    "scenes": [
-      "LIMPIO",
-      "GRUNGE",
-      "PESADO",
-      "SCREAM"
-    ],
-    "desc": "4 escenas para Chris Cornell (Soundgarden): limpio brillante, grunge, pesado con distorsión y scream épico.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "audioslave",
-    "file": "audioslave.json",
-    "name": "AUDIOSLAVE",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "alternative rock",
-      "hard rock",
-      "grunge"
-    ],
-    "scenes": [
-      "ESTROFA",
-      "CORO",
-      "PESADO",
-      "BALADA"
-    ],
-    "desc": "4 escenas para Chris Cornell (Audioslave): directo y oscuro, coro potente, pesado y balada.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "ghost",
-    "file": "ghost.json",
-    "name": "GHOST",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "heavy metal",
-      "hard rock",
-      "doom"
-    ],
-    "scenes": [
-      "OPERÁTICO",
-      "ESTROFA",
-      "CORAL",
-      "OSCURO"
-    ],
-    "desc": "4 escenas para Papa Emeritus (Ghost): operático con hall amplio, estrofa dark, coral con 4 voces y modo oscuro.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "nu-metal",
-    "file": "nu-metal.json",
-    "name": "NU-METAL",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "nu-metal",
-      "rap rock",
-      "alternative metal"
-    ],
-    "scenes": [
-      "RAP-ROCK",
-      "AGRESIVO",
-      "BREAKDOWN",
-      "CORO EMO",
-      "LIMPIO"
-    ],
-    "desc": "5 escenas para covers de Nu-Metal: rap-rock, agresivo, breakdown con growl, coro emotivo y momento limpio.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "grunge",
-    "file": "grunge.json",
-    "name": "GRUNGE",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "grunge",
-      "alternative",
-      "rock"
-    ],
-    "scenes": [
-      "SUSURRO",
-      "ESTROFA",
-      "CORO",
-      "EXPLOSIVO",
-      "UNPLUGGED"
-    ],
-    "desc": "5 escenas para covers de Grunge: del susurro al explosivo, con flanger en coros y versión acústica.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "heavy-metal",
-    "file": "heavy-metal.json",
-    "name": "HEAVY METAL",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "heavy metal",
-      "thrash metal",
-      "metal"
-    ],
-    "scenes": [
-      "DIRECTO",
-      "PESADO",
-      "SCREAM",
-      "GUTURAL",
-      "LIMPIO"
-    ],
-    "desc": "5 escenas para covers de Heavy Metal: directo, pesado con distorsión, scream, gutural con octava baja y limpio.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
-  },
-  {
-    "id": "emo-pop-punk",
-    "file": "emo-pop-punk.json",
-    "name": "EMO / POP PUNK",
-    "author": "Claude",
-    "type": "community",
-    "genre": [
-      "emo",
-      "pop punk",
-      "punk rock"
-    ],
-    "scenes": [
-      "INTRO",
-      "ESTROFA",
-      "CORO",
-      "PUNK",
-      "PUENTE"
-    ],
-    "desc": "5 escenas para covers de Emo/Pop Punk: intro sensible, estrofa directa, coro con doblado, punk puro y puente emotivo.",
-    "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
+    "date": "2026-12-11",
+    "version": 3
   },
   {
     "id": "alt-rock-indie",
@@ -633,10 +39,349 @@
       "ATMOSFÉRICO",
       "PESADO"
     ],
-    "desc": "5 escenas para covers de Alt Rock e Indie: seco, indie con doubles, coro abierto, atmosférico con shimmer y versión pesada.",
+    "desc": "Base general alternativo: voz seca, indie con cinta, coro amplio, atmosférico con phaser y pesado.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "arctic-monkeys",
+    "file": "arctic-monkeys.json",
+    "name": "ARCTIC MONKEYS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "indie rock",
+      "brit pop",
+      "garage"
+    ],
+    "scenes": [
+      "INDIE",
+      "CORO",
+      "CROONER",
+      "PESADO"
+    ],
+    "desc": "Indie británico: cinta corta, resorte, crooner con trémolo y chorus, y escena pesada con OVRDRV.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "audioslave",
+    "file": "audioslave.json",
+    "name": "AUDIOSLAVE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "alternative rock",
+      "hard rock",
+      "grunge"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "PESADO",
+      "BALADA"
+    ],
+    "desc": "Hard rock grunge: hall amplio, delay analógico, detune en coro, escena pesada y balada con coro suave.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "c-voz-en-vivo-bandas",
+    "file": "c-voz-en-vivo-bandas.json",
+    "name": "VOZ EN VIVO",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "rock",
+      "pop",
+      "alternativo",
+      "referencia"
+    ],
+    "scenes": [
+      "ZOÉ",
+      "LARREGUI",
+      "SIDDHARTHA",
+      "PORTER",
+      "CAMILO 7",
+      "LITTLE JSS",
+      "ENJAMBRE",
+      "LOS BUNKERS",
+      "CAFÉ TACVBA"
+    ],
+    "desc": "9 escenas inspiradas en el sonido vocal de bandas icónicas: Zoé, Enjambre, Café Tacvba, Porter, Los Bunkers y más.",
     "downloads": 0,
     "date": "2026-12-03",
-    "version": 2
+    "version": 1
+  },
+  {
+    "id": "deftones",
+    "file": "deftones.json",
+    "name": "DEFTONES",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "alt metal",
+      "shoegaze"
+    ],
+    "scenes": [
+      "SUAVE",
+      "ESTROFA",
+      "PESADO",
+      "SHIMMER"
+    ],
+    "desc": "Shoegaze pesado: reverb HALL oscura, delay de cinta con phaser, fuzz en el pesado y SHIMMER amplio.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "emo-pop-punk",
+    "file": "emo-pop-punk.json",
+    "name": "EMO / POP PUNK",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "emo",
+      "pop punk",
+      "punk rock"
+    ],
+    "scenes": [
+      "INTRO",
+      "ESTROFA",
+      "CORO",
+      "PUNK",
+      "PUENTE"
+    ],
+    "desc": "Base general emo y pop punk: intro suave, estrofa con delay digital, coro con CHOIR, punk y puente.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "foo-fighters",
+    "file": "foo-fighters.json",
+    "name": "FOO FIGHTERS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "alternative rock",
+      "grunge",
+      "rock"
+    ],
+    "scenes": [
+      "LIMPIO",
+      "ESTROFA",
+      "CORO",
+      "EXPLOSIVO"
+    ],
+    "desc": "Rock alternativo: voz limpia con DOBLE, estrofa con slap, coro con detune y escena explosiva con octava.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "ghost",
+    "file": "ghost.json",
+    "name": "GHOST",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "heavy metal",
+      "hard rock",
+      "doom"
+    ],
+    "scenes": [
+      "OPERÁTICO",
+      "ESTROFA",
+      "CORAL",
+      "OSCURO"
+    ],
+    "desc": "Metal operático: coro CHOIR de 5 voces, hall muy largo, cinta con chorus y escena oscura con phaser.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "green-day",
+    "file": "green-day.json",
+    "name": "GREEN DAY",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "punk rock",
+      "pop punk",
+      "alternative"
+    ],
+    "scenes": [
+      "PUNK",
+      "ESTROFA",
+      "CORO",
+      "BALADA"
+    ],
+    "desc": "Punk rock melódico: FET apretado, OVRDRV suave en paralelo, doble de voz y balada con coro y cinta.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "grunge",
+    "file": "grunge.json",
+    "name": "GRUNGE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "grunge",
+      "alternative",
+      "rock"
+    ],
+    "scenes": [
+      "SUSURRO",
+      "ESTROFA",
+      "CORO",
+      "EXPLOSIVO",
+      "UNPLUGGED"
+    ],
+    "desc": "Base general grunge: susurro con aliento, estrofa con OPT, coro con resorte, explosivo con octava y unplugged.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "heavy-metal",
+    "file": "heavy-metal.json",
+    "name": "HEAVY METAL",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "heavy metal",
+      "thrash metal",
+      "metal"
+    ],
+    "scenes": [
+      "DIRECTO",
+      "PESADO",
+      "SCREAM",
+      "GUTURAL",
+      "LIMPIO"
+    ],
+    "desc": "Base general metal: voz directa, pesado con DISTORT, scream con plato, gutural con octava y limpio con chorus.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "korn",
+    "file": "korn.json",
+    "name": "KORN",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "metal",
+      "alternative"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "LLANTO",
+      "BREAKDOWN"
+    ],
+    "desc": "Nu-metal oscuro: EQ grave, delay analógico, coro con CHOIR, llanto con hall oscuro y breakdown con GROWL.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "limp-bizkit",
+    "file": "limp-bizkit.json",
+    "name": "LIMP BIZKIT",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "rap rock",
+      "rock"
+    ],
+    "scenes": [
+      "RAP",
+      "AGRESIVO",
+      "CORO",
+      "BREAKDOWN"
+    ],
+    "desc": "Rap-rock: compresor VCA seco con slap, grito con DISTORT y breakdown con octava grave y fuzz.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "linkin-park",
+    "file": "linkin-park.json",
+    "name": "LINKIN PARK",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "alternative",
+      "rock"
+    ],
+    "scenes": [
+      "LIMPIO",
+      "ESTROFA",
+      "CORO",
+      "SCREAM"
+    ],
+    "desc": "Estilo Linkin Park: limpio con DOBLE y plato, delay digital rítmico, coro con CHOIR y scream con reverb GATED.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "marilyn-manson",
+    "file": "marilyn-manson.json",
+    "name": "MARILYN MANSON",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "industrial rock",
+      "shock rock",
+      "metal"
+    ],
+    "scenes": [
+      "OSCURO",
+      "ESTROFA",
+      "INDUSTRIAL",
+      "TEATRAL"
+    ],
+    "desc": "Shock rock: voz oscura con phaser, estrofa con octava abajo, industrial con BITCRSH y escena teatral.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "mcr",
+    "file": "mcr.json",
+    "name": "MY CHEM ROMANCE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "emo",
+      "pop punk",
+      "alternative"
+    ],
+    "scenes": [
+      "TEATRAL",
+      "EMO",
+      "CORAL",
+      "PUNK"
+    ],
+    "desc": "Emo teatral: octava y delay punteado, estrofa con chorus, coral de 4 voces y punk directo.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
   },
   {
     "id": "metalcore",
@@ -656,9 +401,274 @@
       "BREAKDOWN",
       "CORO CANTO"
     ],
-    "desc": "5 escenas para covers de Metalcore: clean melódico, estrofa pesada, scream, breakdown con growl y coro cantado.",
+    "desc": "Metalcore: limpio melódico con CHOIR, gate de estrofa, scream con DISTORT, breakdown con GROWL y coro cantado.",
     "downloads": 0,
-    "date": "2026-12-03",
-    "version": 2
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "metallica",
+    "file": "metallica.json",
+    "name": "METALLICA",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "metal",
+      "thrash metal",
+      "rock"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "GRITO",
+      "LIMPIO"
+    ],
+    "desc": "Voz de thrash: comp FET, gate de estrofa, capa DISTORT en el grito y limpio con cinta y detune.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "muse",
+    "file": "muse.json",
+    "name": "MUSE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "alt rock",
+      "prog rock",
+      "space rock"
+    ],
+    "scenes": [
+      "DRAMÁTICO",
+      "ESTROFA",
+      "CORO",
+      "SHIMMER"
+    ],
+    "desc": "Épico: octavas arriba y abajo, hall largo, delay digital, fuzz con octava en estrofa y SHIMMER.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "nirvana",
+    "file": "nirvana.json",
+    "name": "NIRVANA",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "grunge",
+      "alternative",
+      "rock"
+    ],
+    "scenes": [
+      "SUSURRO",
+      "ESTROFA",
+      "CORO",
+      "GRITO"
+    ],
+    "desc": "Grunge crudo: susurro con aliento, estrofa con OVRDRV bajo, coro con fuzz en paralelo y grito FUZZ.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "nu-metal",
+    "file": "nu-metal.json",
+    "name": "NU-METAL",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "rap rock",
+      "alternative metal"
+    ],
+    "scenes": [
+      "RAP-ROCK",
+      "AGRESIVO",
+      "BREAKDOWN",
+      "CORO EMO",
+      "LIMPIO"
+    ],
+    "desc": "Base general nu-metal: rap-rock seco, agresivo con TRASHVOX, breakdown con GROWL y coro emo con plato.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "pearl-jam",
+    "file": "pearl-jam.json",
+    "name": "PEARL JAM",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "grunge",
+      "rock",
+      "alternative"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "GRITO",
+      "ACUSTICO"
+    ],
+    "desc": "Grunge cálido: OPT con color, hall natural, cinta, doblaje en quintas y grito con OVRDRV.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "rammstein",
+    "file": "rammstein.json",
+    "name": "RAMMSTEIN",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "industrial metal",
+      "neue deutsche härte",
+      "metal"
+    ],
+    "scenes": [
+      "INDUSTRIAL",
+      "ESTROFA",
+      "CORO",
+      "GUTURAL"
+    ],
+    "desc": "Industrial: voz grave con octava abajo, OVRDRV + BITCRSH en capa, coro de octavas y gutural con GROWL.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "simple-plan",
+    "file": "simple-plan.json",
+    "name": "SIMPLE PLAN",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "pop punk",
+      "emo",
+      "punk rock"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "PUENTE",
+      "PUNK"
+    ],
+    "desc": "Pop punk: FET brillante, delay digital corto, coros con detune y puente con delay punteado.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "slipknot",
+    "file": "slipknot.json",
+    "name": "SLIPKNOT",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "metal",
+      "heavy"
+    ],
+    "scenes": [
+      "AGRESIVO",
+      "GROWL",
+      "CORO EMO",
+      "LIMPIO"
+    ],
+    "desc": "Agresivo: compresor DSTR, doble capa distorsionada con octava grave en el growl, coro emo con CHOIR y limpio oscuro.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "soad",
+    "file": "soad.json",
+    "name": "SOAD",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "nu-metal",
+      "alternative metal",
+      "rock"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "GRITO",
+      "TEATRAL"
+    ],
+    "desc": "Voz teatral de SOAD: ráfagas con gate y FET, coro en quintas, grito con OVRDRV y escena TEATRAL con octava y hall.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "soundgarden",
+    "file": "soundgarden.json",
+    "name": "SOUNDGARDEN",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "grunge",
+      "alternative metal",
+      "hard rock"
+    ],
+    "scenes": [
+      "LIMPIO",
+      "GRUNGE",
+      "PESADO",
+      "SCREAM"
+    ],
+    "desc": "Voz de Cornell: OPT cálido, plato, doblaje a la octava, grito amplio y escena pesada con OVRDRV.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "the-killers",
+    "file": "the-killers.json",
+    "name": "THE KILLERS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "indie rock",
+      "pop rock",
+      "synth pop"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "PUENTE",
+      "OUTRO"
+    ],
+    "desc": "Indie brillante: plato amplio, delay digital punteado, coro con CHOIR y chorus, puente y outro etéreos.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
+  },
+  {
+    "id": "the-strokes",
+    "file": "the-strokes.json",
+    "name": "THE STROKES",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "indie rock",
+      "garage rock",
+      "lo-fi"
+    ],
+    "scenes": [
+      "RETRO",
+      "ESTROFA",
+      "CORO",
+      "SOLO"
+    ],
+    "desc": "Garage lo-fi: voz con banda recortada en paralelo (RADIO), resorte y trémolo; sin reverbs grandes.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 3
   }
 ]

@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'banks/c-*.json'
-      - 'banks/f-*.json'
+      - 'banks/*.json'
+      - '!banks/_indice.json'
 
 jobs:
   reindex:
@@ -39,9 +39,9 @@ jobs:
               bank = data.get("bank", {})
 
               # Extraer nombres de escenas
-              raw_scenes = bank.get("scenes", [])
+              raw_scenes = bank.get("sc", bank.get("scenes", []))
               if isinstance(raw_scenes, list):
-                  scenes = [s.get("name", "") if isinstance(s, dict) else str(s) for s in raw_scenes]
+                  scenes = [(s.get("n") or s.get("name") or "") if isinstance(s, dict) else str(s) for s in raw_scenes]
               else:
                   scenes = meta.get("scenes", [])
 
