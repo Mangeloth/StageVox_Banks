@@ -89,6 +89,28 @@
     "version": 3
   },
   {
+    "id": "blink-182",
+    "file": "blink-182.json",
+    "name": "BLINK-182",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "pop punk",
+      "punk rock",
+      "alternative"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "PUNK",
+      "EMOTIVO"
+    ],
+    "desc": "Pop punk rápido: compresor FET apretado, capa DISTORT suave, doblaje y una escena emotiva con delay.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
+  },
+  {
     "id": "c-voz-en-vivo-bandas",
     "file": "c-voz-en-vivo-bandas.json",
     "name": "VOZ EN VIVO",
@@ -160,6 +182,29 @@
     "downloads": 0,
     "date": "2026-12-11",
     "version": 3
+  },
+  {
+    "id": "evanescence",
+    "file": "evanescence.json",
+    "name": "EVANESCENCE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "gothic metal",
+      "alt rock",
+      "symphonic rock"
+    ],
+    "scenes": [
+      "BALADA",
+      "OSCURO",
+      "CORO",
+      "OPERÁTICO",
+      "PESADO"
+    ],
+    "desc": "Voz de soprano oscura: plato largo, coros de 4 voces, delay ping-pong y escenas operática y pesada.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
   },
   {
     "id": "foo-fighters",
@@ -272,6 +317,28 @@
     "downloads": 0,
     "date": "2026-12-11",
     "version": 3
+  },
+  {
+    "id": "incubus",
+    "file": "incubus.json",
+    "name": "INCUBUS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "alt rock",
+      "funk rock",
+      "post-grunge"
+    ],
+    "scenes": [
+      "LIMPIO",
+      "ESTROFA",
+      "CORO",
+      "ATMOSFÉRICO"
+    ],
+    "desc": "Voz suave y melódica: compresor OPT, cinta con chorus, coro con detune y escena atmosférica para falsete.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
   },
   {
     "id": "korn",
@@ -496,6 +563,51 @@
     "version": 3
   },
   {
+    "id": "oasis",
+    "file": "oasis.json",
+    "name": "OASIS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "britpop",
+      "rock",
+      "indie rock"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "BALADA",
+      "EXPLOSIVO"
+    ],
+    "desc": "Voz británica cruda: medios marcados, voz doblada, plato corto, coro grande y escena explosiva.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
+  },
+  {
+    "id": "paramore",
+    "file": "paramore.json",
+    "name": "PARAMORE",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "pop punk",
+      "emo",
+      "alt pop"
+    ],
+    "scenes": [
+      "ESTROFA",
+      "CORO",
+      "PUNK",
+      "BALADA",
+      "SINTÉTICO"
+    ],
+    "desc": "Voz femenina potente: filtro de graves más alto, coros apilados con CHOIR, delay digital y escena sintética.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
+  },
+  {
     "id": "pearl-jam",
     "file": "pearl-jam.json",
     "name": "PEARL JAM",
@@ -538,6 +650,28 @@
     "downloads": 0,
     "date": "2026-12-11",
     "version": 3
+  },
+  {
+    "id": "red-hot-chili-peppers",
+    "file": "red-hot-chili-peppers.json",
+    "name": "CHILI PEPPERS",
+    "author": "Claude",
+    "type": "community",
+    "genre": [
+      "funk rock",
+      "alt rock",
+      "rock"
+    ],
+    "scenes": [
+      "RAPEADO",
+      "ESTROFA",
+      "CORO",
+      "BALADA"
+    ],
+    "desc": "Red Hot Chili Peppers: voz rítmica y seca para estrofas habladas, coro con octava arriba y balada con cinta.",
+    "downloads": 0,
+    "date": "2026-12-11",
+    "version": 1
   },
   {
     "id": "simple-plan",
