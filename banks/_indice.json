@@ -18,8 +18,8 @@
     ],
     "desc": "Grunge oscuro: delay analógico, phaser, armonías en quintas y hall con agudos apagados.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "alt-rock-indie",
@@ -41,8 +41,8 @@
     ],
     "desc": "Base general alternativo: voz seca, indie con cinta, coro amplio, atmosférico con phaser y pesado.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "arctic-monkeys",
@@ -61,10 +61,10 @@
       "CROONER",
       "PESADO"
     ],
-    "desc": "Indie británico: cinta corta, resorte, crooner con trémolo y chorus, y escena pesada con OVRDRV.",
+    "desc": "Indie británico: cinta corta, resorte, crooner con trémolo y chorus, y escena pesada con GARGANTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "audioslave",
@@ -83,10 +83,10 @@
       "PESADO",
       "BALADA"
     ],
-    "desc": "Hard rock grunge: hall amplio, delay analógico, detune en coro, escena pesada y balada con coro suave.",
+    "desc": "Hard rock grunge: hall amplio, delay analógico, GARGANTA en el pesado y balada con ALIENTO y RESPUESTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "blink-182",
@@ -105,10 +105,10 @@
       "PUNK",
       "EMOTIVO"
     ],
-    "desc": "Pop punk rápido: compresor FET apretado, capa DISTORT suave, doblaje y una escena emotiva con delay.",
+    "desc": "Pop punk rápido: compresor FET apretado, GARGANTA en el punk, doblaje y una escena emotiva con delay.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "c-voz-en-vivo-bandas",
@@ -135,8 +135,8 @@
     ],
     "desc": "9 escenas inspiradas en el sonido vocal de bandas icónicas: Zoé, Enjambre, Café Tacvba, Porter, Los Bunkers y más.",
     "downloads": 0,
-    "date": "2026-12-03",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "deftones",
@@ -157,8 +157,8 @@
     ],
     "desc": "Shoegaze pesado: reverb HALL oscura, delay de cinta con phaser, fuzz en el pesado y SHIMMER amplio.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "emo-pop-punk",
@@ -180,8 +180,8 @@
     ],
     "desc": "Base general emo y pop punk: intro suave, estrofa con delay digital, coro con CHOIR, punk y puente.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "evanescence",
@@ -201,10 +201,10 @@
       "OPERÁTICO",
       "PESADO"
     ],
-    "desc": "Voz de soprano oscura: plato largo, coros de 4 voces, delay ping-pong y escenas operática y pesada.",
+    "desc": "Soprano oscura: coros de 4 voces, ping-pong, balada con RESPUESTA, operática con MAREA y pesada con GARGANTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "foo-fighters",
@@ -225,8 +225,8 @@
     ],
     "desc": "Rock alternativo: voz limpia con DOBLE, estrofa con slap, coro con detune y escena explosiva con octava.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "ghost",
@@ -245,10 +245,10 @@
       "CORAL",
       "OSCURO"
     ],
-    "desc": "Metal operático: coro CHOIR de 5 voces, hall muy largo, cinta con chorus y escena oscura con phaser.",
+    "desc": "Metal operático: coro CHOIR de 5 voces, MAREA en la operática, cinta con chorus y escena oscura con phaser.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "green-day",
@@ -267,10 +267,10 @@
       "CORO",
       "BALADA"
     ],
-    "desc": "Punk rock melódico: FET apretado, OVRDRV suave en paralelo, doble de voz y balada con coro y cinta.",
+    "desc": "Punk rock melódico: FET apretado, GARGANTA al empujar, doble de voz y balada con coro y RESPUESTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "grunge",
@@ -292,8 +292,8 @@
     ],
     "desc": "Base general grunge: susurro con aliento, estrofa con OPT, coro con resorte, explosivo con octava y unplugged.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "heavy-metal",
@@ -313,10 +313,10 @@
       "GUTURAL",
       "LIMPIO"
     ],
-    "desc": "Base general metal: voz directa, pesado con DISTORT, scream con plato, gutural con octava y limpio con chorus.",
+    "desc": "Base general metal: voz directa, pesado con GARGANTA, scream con plato, gutural con octava y limpio con chorus.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "incubus",
@@ -337,8 +337,8 @@
     ],
     "desc": "Voz suave y melódica: compresor OPT, cinta con chorus, coro con detune y escena atmosférica para falsete.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "korn",
@@ -357,10 +357,10 @@
       "LLANTO",
       "BREAKDOWN"
     ],
-    "desc": "Nu-metal oscuro: EQ grave, delay analógico, coro con CHOIR, llanto con hall oscuro y breakdown con GROWL.",
+    "desc": "Nu-metal oscuro: EQ grave, delay analógico, coro con CHOIR, llanto con ALIENTO y breakdown con GROWL.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "limp-bizkit",
@@ -381,8 +381,8 @@
     ],
     "desc": "Rap-rock: compresor VCA seco con slap, grito con DISTORT y breakdown con octava grave y fuzz.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "linkin-park",
@@ -403,8 +403,8 @@
     ],
     "desc": "Estilo Linkin Park: limpio con DOBLE y plato, delay digital rítmico, coro con CHOIR y scream con reverb GATED.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "marilyn-manson",
@@ -425,8 +425,8 @@
     ],
     "desc": "Shock rock: voz oscura con phaser, estrofa con octava abajo, industrial con BITCRSH y escena teatral.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "mcr",
@@ -447,8 +447,8 @@
     ],
     "desc": "Emo teatral: octava y delay punteado, estrofa con chorus, coral de 4 voces y punk directo.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "metalcore",
@@ -470,8 +470,8 @@
     ],
     "desc": "Metalcore: limpio melódico con CHOIR, gate de estrofa, scream con DISTORT, breakdown con GROWL y coro cantado.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "metallica",
@@ -492,8 +492,8 @@
     ],
     "desc": "Voz de thrash: comp FET, gate de estrofa, capa DISTORT en el grito y limpio con cinta y detune.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "muse",
@@ -512,10 +512,10 @@
       "CORO",
       "SHIMMER"
     ],
-    "desc": "Épico: octavas arriba y abajo, hall largo, delay digital, fuzz con octava en estrofa y SHIMMER.",
+    "desc": "Épico: octavas arriba y abajo, MAREA que crece al empujar, delay digital, fuzz con octava y SHIMMER.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "nirvana",
@@ -536,8 +536,8 @@
     ],
     "desc": "Grunge crudo: susurro con aliento, estrofa con OVRDRV bajo, coro con fuzz en paralelo y grito FUZZ.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "nu-metal",
@@ -559,8 +559,8 @@
     ],
     "desc": "Base general nu-metal: rap-rock seco, agresivo con TRASHVOX, breakdown con GROWL y coro emo con plato.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "oasis",
@@ -581,8 +581,8 @@
     ],
     "desc": "Voz británica cruda: medios marcados, voz doblada, plato corto, coro grande y escena explosiva.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "paramore",
@@ -604,8 +604,8 @@
     ],
     "desc": "Voz femenina potente: filtro de graves más alto, coros apilados con CHOIR, delay digital y escena sintética.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "pearl-jam",
@@ -626,8 +626,8 @@
     ],
     "desc": "Grunge cálido: OPT con color, hall natural, cinta, doblaje en quintas y grito con OVRDRV.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "rammstein",
@@ -648,8 +648,8 @@
     ],
     "desc": "Industrial: voz grave con octava abajo, OVRDRV + BITCRSH en capa, coro de octavas y gutural con GROWL.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "red-hot-chili-peppers",
@@ -668,10 +668,10 @@
       "CORO",
       "BALADA"
     ],
-    "desc": "Red Hot Chili Peppers: voz rítmica y seca para estrofas habladas, coro con octava arriba y balada con cinta.",
+    "desc": "Voz rítmica y seca para estrofas habladas, coro con octava arriba y balada con RESPUESTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 1
+    "date": "2026-12-24",
+    "version": 2
   },
   {
     "id": "simple-plan",
@@ -692,8 +692,8 @@
     ],
     "desc": "Pop punk: FET brillante, delay digital corto, coros con detune y puente con delay punteado.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "slipknot",
@@ -714,8 +714,8 @@
     ],
     "desc": "Agresivo: compresor DSTR, doble capa distorsionada con octava grave en el growl, coro emo con CHOIR y limpio oscuro.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "soad",
@@ -734,10 +734,10 @@
       "GRITO",
       "TEATRAL"
     ],
-    "desc": "Voz teatral de SOAD: ráfagas con gate y FET, coro en quintas, grito con OVRDRV y escena TEATRAL con octava y hall.",
+    "desc": "Teatral: ráfagas con gate y FET, coro en quintas, grito con OVRDRV y escena TEATRAL con octava y MAREA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "soundgarden",
@@ -756,10 +756,10 @@
       "PESADO",
       "SCREAM"
     ],
-    "desc": "Voz de Cornell: OPT cálido, plato, doblaje a la octava, grito amplio y escena pesada con OVRDRV.",
+    "desc": "Estilo Cornell: OPT cálido, plato, doblaje a la octava, grito amplio y escena pesada con GARGANTA.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "the-killers",
@@ -780,8 +780,8 @@
     ],
     "desc": "Indie brillante: plato amplio, delay digital punteado, coro con CHOIR y chorus, puente y outro etéreos.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   },
   {
     "id": "the-strokes",
@@ -802,7 +802,7 @@
     ],
     "desc": "Garage lo-fi: voz con banda recortada en paralelo (RADIO), resorte y trémolo; sin reverbs grandes.",
     "downloads": 0,
-    "date": "2026-12-11",
-    "version": 3
+    "date": "2026-12-24",
+    "version": 4
   }
 ]
